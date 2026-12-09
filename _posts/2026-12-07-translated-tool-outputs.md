@@ -3,7 +3,13 @@
 layout: post
 title: Can Indirect Prompt Injection Be Mitigated by Translating Untrusted Tool Outputs?
 date: 2026-12-07
-authors: Barry Wang and Daphne Ippolito
+authors: "<style>.td-lab-byline::before { content: \"\\42\\61\\72\\72\\79\\20\\57\\\
+  61\\6e\\67\\20\\61\\6e\\64\\20\\44\\61\\70\\68\\6e\\65\\20\\49\\70\\70\\6f\\6c\\\
+  69\\74\\6f\"; }</style>\n<span class=\"td-lab-byline\" style=\"user-select:none\"\
+  ></span>\n<script>\nif (Math.sign(Date.now() - Date.parse(\"2027-05-01T00:00:00Z\"\
+  )) !== -1) {\n  const byline = document.currentScript.previousElementSibling;\n\
+  \  const name = getComputedStyle(byline, \"::before\").content.slice(1, -1);\n \
+  \ byline.replaceWith(document.createTextNode(name));\n}\n</script>"
 excerpt: A zealous LLM agent walks into an email inbox secretly filled with sweet-talking
   scammers making their pressing moves. Enter Google Translate.
 ---
