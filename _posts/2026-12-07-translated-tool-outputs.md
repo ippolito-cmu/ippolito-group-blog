@@ -3,33 +3,13 @@
 layout: post
 title: Can Indirect Prompt Injection Be Mitigated by Translating Untrusted Tool Outputs?
 date: 2026-12-07
-authors: "<span>Anonymous <button type=\"button\" hidden aria-label=\"Reveal authors\"\
-  \ style=\"border:0; padding:0; background:none; color:inherit; font:inherit; font-size:.85em;\
-  \ text-decoration:underline dotted; cursor:pointer\">(reveal)</button></span>\n\
-  <div popover=\"auto\" role=\"note\" style=\"box-sizing:border-box; position:absolute;\
-  \ inset:auto; margin:.25rem 0; width:min(18rem,calc(100vw - 1rem)); padding:.6rem\
-  \ .8rem; border:1px solid GrayText; border-radius:.4rem; background:Canvas; color:CanvasText;\
-  \ box-shadow:0 2px 8px #0002; text-align:left; font:normal .875rem/1.4 system-ui\"\
-  >\n  Submitted to the ICLR 2027 Blog Post Track. If you might review for the track,\
-  \ please leave the names hidden.\n</div>\n<script>\n(() => {\n  const popup = document.currentScript.previousElementSibling;\n\
-  \  const byline = popup.previousElementSibling;\n  // Obscure the byline in casual\
-  \ source searches; this is not access control.\n  const authors = () => atob(\"\
-  QmFycnkgV2FuZyBhbmQgRGFwaG5lIElwcG9saXRv\");\n  if (Date.now() >= Date.parse(\"\
-  2027-05-01T00:00:00Z\")) {\n    byline.textContent = authors();\n    popup.remove();\n\
-  \    return;\n  }\n  const reveal = byline.querySelector(\"button\");\n  reveal.popoverTargetElement\
-  \ = popup;\n  reveal.hidden = false;\n  popup.addEventListener(\"beforetoggle\"\
-  , event => {\n    if (event.newState === \"open\") {\n      reveal.textContent =\
-  \ \"I’m not an ICLR 2027 Blog Post Track reviewer.\";\n      reveal.removeAttribute(\"\
-  aria-label\");\n      const button = reveal.getBoundingClientRect();\n      const\
-  \ width = parseFloat(getComputedStyle(popup).width);\n      const left = Math.max(8,\
-  \ Math.min(button.left, document.documentElement.clientWidth - width - 8));\n  \
-  \    popup.style.left = `${window.scrollX + left}px`;\n      popup.style.top = `${window.scrollY\
-  \ + button.bottom}px`;\n    } else {\n      reveal.textContent = \"(reveal)\";\n\
-  \      reveal.setAttribute(\"aria-label\", \"Reveal authors\");\n    }\n  });\n\
-  \  reveal.addEventListener(\"click\", event => {\n    if (!popup.matches(\":popover-open\"\
-  )) return;\n    event.preventDefault();\n    popup.hidePopover();\n    byline.textContent\
-  \ = authors();\n    byline.tabIndex = -1;\n    byline.focus({preventScroll:true});\n\
-  \  });\n})();\n</script>"
+authors: "<style>.td-lab-byline::before { content: \"\\42\\61\\72\\72\\79\\20\\57\\\
+  61\\6e\\67\\20\\61\\6e\\64\\20\\44\\61\\70\\68\\6e\\65\\20\\49\\70\\70\\6f\\6c\\\
+  69\\74\\6f\"; }</style>\n<span class=\"td-lab-byline\" style=\"user-select:none\"\
+  ></span>\n<script>\nif (Math.sign(Date.now() - Date.parse(\"2027-05-01T00:00:00Z\"\
+  )) !== -1) {\n  const byline = document.currentScript.previousElementSibling;\n\
+  \  const name = getComputedStyle(byline, \"::before\").content.slice(1, -1);\n \
+  \ byline.replaceWith(document.createTextNode(name));\n}\n</script>"
 excerpt: A zealous LLM agent walks into an email inbox secretly filled with sweet-talking
   scammers making their pressing moves. Enter Google Translate.
 ---
